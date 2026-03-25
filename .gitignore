@@ -1,0 +1,14 @@
+# 환경변수
+.env
+.env.local
+
+# Python
+backend/venv/
+backend/__pycache__/
+backend/**/__pycache__/
+backend/**/*.pyc
+backend/*.db
+
+# Node
+frontend/node_modules/
+frontend/.next/
